@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WarrantyScan Mobile Demo</title>
+    <meta name="description" content="A mobile app showcase for receipt scanning, warranty reminders, and service tracking." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Mobile App Demo</p>
+          <h1>WarrantyScan Mobile</h1>
+          <p>
+            A mobile-first warranty assistant that turns receipts, item photos, and service dates into a clean ownership timeline with smart reminders.
+          </p>
+          <div class="actions">
+            <button class="primary" data-screen="scan">Try scan flow</button>
+            <button class="secondary" data-screen="timeline">View timeline</button>
+          </div>
+        </div>
+
+        <div class="phone" aria-label="WarrantyScan phone demo">
+          <div class="phone-top"></div>
+          <div class="screen active" id="scan">
+            <div class="status">9:41 <span>LTE 100%</span></div>
+            <h2>Scan Receipt</h2>
+            <div class="camera-frame">
+              <div class="receipt">
+                <strong>Wireless Earbuds</strong>
+                <span>Purchased 23 May 2026</span>
+                <span>Warranty 24 months</span>
+              </div>
+            </div>
+            <button class="scan-button">Capture</button>
+            <div class="mini-grid">
+              <span>OCR Ready</span>
+              <span>Item Photo</span>
+              <span>Offline Draft</span>
+            </div>
+          </div>
+          <div class="screen" id="timeline">
+            <div class="status">9:41 <span>LTE 100%</span></div>
+            <h2>Warranty Timeline</h2>
+            <article class="product-card">
+              <strong>Wireless Earbuds</strong>
+              <span>Active · 1 year 11 months left</span>
+            </article>
+            <ol class="timeline">
+              <li><b>Purchased</b><span>Receipt saved</span></li>
+              <li><b>Standard Warranty</b><span>Expires 23 May 2028</span></li>
+              <li><b>Service Reminder</b><span>Notify 30 days before</span></li>
+            </ol>
+            <div class="alert-card">Keep proof ready for claims.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof">
+        <article>
+          <strong>Tech Focus</strong>
+          <p>PWA mobile shell, camera/scan flow mock, local state, offline-friendly drafts, reminder UX, API-ready data model.</p>
+        </article>
+        <article>
+          <strong>Client Value</strong>
+          <p>Useful for warranty platforms, service providers, retailers, insurance products, and any mobile workflow that starts from a photo.</p>
+        </article>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
