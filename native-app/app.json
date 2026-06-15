@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "WarrantyScan",
+    "slug": "warrantyscan-native",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "scheme": "warrantyscan",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.hunterho.warrantyscan"
+    },
+    "android": {
+      "package": "com.hunterho.warrantyscan",
+      "permissions": ["CAMERA", "POST_NOTIFICATIONS"],
+      "adaptiveIcon": {
+        "backgroundColor": "#07111f"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
